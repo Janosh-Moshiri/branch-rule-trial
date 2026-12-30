@@ -1,5 +1,5 @@
-name: journey
-on: pull_request
+name: probe
+on: [push, workflow_dispatch]
 permissions:
   contents: read
 jobs:
